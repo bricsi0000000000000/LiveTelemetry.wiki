@@ -1,1 +1,0 @@
-[Live](https://github.com/bricsi0000000000000/LiveTelemetry/wiki/Live-menu)
